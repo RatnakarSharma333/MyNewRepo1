@@ -8,3 +8,22 @@
 </style>
 
 ------V1 version fo the code is provided------------
+
+
+------V2 version of the code is updated by dev2-------
+
+import java.util.HashSet;
+import java.util.Set;
+public class Geeks{
+    public static void main(String[] args){
+        Set<String> fruits = new HashSet<>();
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.add("Apple");
+        System.out.println("Size: " + fruits.size());
+        System.out.println("Contains Apple: " + fruits.contains("Apple"));
+    }
+}
+
+-----------------------------------------
+
