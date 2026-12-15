@@ -7,6 +7,7 @@
     }
 </style>
 
+<<<<<<< Updated upstream
 ------V1 version fo the code is provided------------
 
 
@@ -26,4 +27,41 @@ public class Geeks{
 }
 
 -----------------------------------------
+=======
+------V1 version fo the code is provided-----------
+
+
+------V3 version of the code is updating by dev3-------------------
+
+
+import java.util.LinkedHashSet;
+import java.util.Set;
+public class Geeks{
+    public static void main(String[] args){
+        Set<String> set = new LinkedHashSet<>();
+
+        // Adding elements
+        set.add("A");
+        set.add("B");
+        set.add("C");
+        set.add("B");
+        System.out.println("Initial Set: " + set);
+
+        // Searching for an element
+        System.out.println("Contains B: " + set.contains("B"));
+
+        // Removing an element
+        set.remove("B");
+        System.out.println("After Removal: " + set);
+
+        // Iterating over elements
+        for (String element : set) {
+            System.out.println(element);
+        }
+    }
+}
+
+-------V3 version of the code has been provided-----------
+
+>>>>>>> Stashed changes
 
