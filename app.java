@@ -15,3 +15,30 @@ public class Geeks {
 }
 ---------V1 Version of the code------------
 
+-------  V2 Version of the code-----------
+
+class Geeks{
+
+    // Class-level field
+    static int v = 100;
+
+    // Instance field
+    int i = 10;
+    public void display(){
+
+        // Local variable
+        int s = 20;
+        System.out.println(v);
+        System.out.println(i);
+        System.out.println(s);
+    }
+}
+public class Main{
+    public static void main(String[] args){
+
+        // Create an object
+        Geeks g = new Geeks();
+        g.display();
+    }
+}
+----------------------------------------
